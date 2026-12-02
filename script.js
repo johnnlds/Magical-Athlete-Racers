@@ -991,7 +991,11 @@ const interactionData = [
   },
   {
     racers: ["Kraken", "Baba Yaga"],
-    text: "Kraken's mass warp brings racers onto Baba Yaga's space, triggering her trip ability. The gathering can turn into a mass pileup."
+    text: "If Baba Yaga is warped to Kraken's space, only racers already on Kraken's space are tripped; racers warped alongside Baba Yaga are not tripped."
+  },
+  {
+    racers: ["Kraken", "Baba Yaga"],
+    text: "If Baba Yaga is already on Kraken's space when Kraken uses his ability, all racers warped to that space are tripped."
   },
   {
     racers: ["Critic"],
@@ -1051,6 +1055,65 @@ const interactionData = [
     racers: ["Show-Off", "Dicemonger"],
     text: "Show-Off can extend their rolling by using Dicemonger's ability, previous rolls do not get cancelled."
   }
+  {
+    racers: ["Baba Yaga", "M.O.U.T.H."],
+    text: "M.O.U.T.H. trips when landing on Baba Yaga, and Baba Yaga is eaten."
+  },
+  {
+    racers: ["Baba Yaga"],
+    category: "General",
+    text: "Players landing on a space with Baba Yaga simultaneously do not trip."
+  },
+  {
+    racers: ["Banana", "Bite Mark"],
+    text: "W.E.R.E.M.O.U.T.H. is tripped when passing Banana, but Banana is eliminated."
+  },
+  {
+    racers: ["Centaur", "Null"],
+    text: "When Centaur passes Null, Centaur's ability is removed and Null does not move back."
+  },
+  {
+    racers: ["Cheatah"],
+    category: "General",
+    text: "Cheatah does not roll, so powers that involve rolling do not affect Cheatah (e.g., Inchworm)."
+  },
+  {
+    racers: ["Copycat", "Bite Mark"],
+    text: "If Bite Mark is in the lead and Copycat rolls a 1 or 2, Copycat turns into W.E.R.E.M.O.U.T.H."
+  },
+  {
+    racers: ["Copycat", "Hog Knight"],
+    text: "Copycat cannot copy Hog Knight's +2."
+  },
+  {
+    racers: ["Copycat", "Mush"],
+    text: "Copycat does not copy Mush's added powers but may gain powers of its own."
+  },
+  {
+    racers: ["Party Pooper"],
+    category: "General",
+    text: "All 6s must be rerolled, even outside of a main move (e.g., during a Duel)."
+  },
+  {
+    racers: ["Flip Flop", "M.O.U.T.H."],
+    text: "If Flip Flop is sharing a spot with another racer, Flip Flop can flop with M.O.U.T.H. to eliminate that other racer."
+  },
+  {
+    racers: ["Skipper", "Genius"],
+    text: "Genius does not go again if they correctly predict a 1; Skipper goes next."
+  },
+  {
+    racers: ["Le Saboteur", "Gunk"],
+    text: "If a 3 is rolled, that racer moves backwards 2 spaces."
+  },
+  {
+    racers: ["Mr. Dice Guy", "Inchworm"],
+    text: "If any of Mr. Dice Guy's rolls are a 1, Inchworm moves 1 instead."
+  },
+  {
+    racers: ["Mr. Dice Guy", "Skipper"],
+    text: "If any of Mr. Dice Guy's rolls are a 1, Skipper goes next."
+  },
 ];
 
 /* =========================
