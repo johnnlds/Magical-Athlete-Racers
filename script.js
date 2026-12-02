@@ -1009,7 +1009,7 @@ const interactionData = [
   {
     racers: ["Cheatah"],
     category: "General",
-    text: "This does not count as a roll for the purposes of triggering powers."
+    text: "Cheatah does not roll, so powers that involve rolling do not affect Cheatah (e.g., Inchworm). This does not count as a roll for the purposes of triggering powers."
   },
   {
     racers: ["Understudy", "Hog Knight"],
@@ -1042,11 +1042,6 @@ const interactionData = [
     text: "If any of Mr. Dice Guy's rolls are a 3, they move backwards regardless of the number they chose."
   },
   {
-    racers: ["Party Pooper"],
-    category: "General",
-    text: "6's are rerolled on all moves, not just main moves."
-  },
-  {
     racers: ["Streaker"],
     category: "General",
     text: "Streaker gets 1 total point regardless of the amount of racers they pass."
@@ -1071,11 +1066,6 @@ const interactionData = [
   {
     racers: ["Centaur", "Null"],
     text: "When Centaur passes Null, Centaur's ability is removed and Null does not move back."
-  },
-  {
-    racers: ["Cheatah"],
-    category: "General",
-    text: "Cheatah does not roll, so powers that involve rolling do not affect Cheatah (e.g., Inchworm)."
   },
   {
     racers: ["Copycat", "Bite Mark"],
