@@ -785,6 +785,18 @@ const interactionData = [
     text: "If Alchemist rolls 1 and uses Transmute ‘N’ Scoot to move 4, Skipper still triggers because Alchemist rolled a 1. Skipper takes the next turn after Alchemist’s turn."
   },
   {
+    racers: ["Bite Mark", "Inchworm"],
+    text: "If Bite Mark rolls a 1, they transform but Inchworm steals their move."
+  },
+  {
+    racers: ["Blunderdog", "Le Saboteur"],
+    text: "If Blunderdog rolls a 3 and is not in first place, he moves forward, not backwards."
+  },
+  {
+    racers: ["Critic", "Party Pooper"],
+    text: "When a 6 is rolled, if Critic is closer in turn order, he may force the reroll before the Party Pooper to keep him from moving."
+  },
+  {
     racers: ["Baba Yaga", "Duelist"],
     text: "If Duelist shares Baba Yaga’s space, they can duel, but Duelist still trips from Baba Yaga."
   },
@@ -794,7 +806,7 @@ const interactionData = [
   },
   {
     racers: ["Baba Yaga", "Hypnotist"],
-    text: "Hypnotist can warp Baba Yaga onto Hypnotist’s space, but Hypnotist trips."
+    text: "Hypnotist can warp Baba Yaga onto Hypnotist’s space, but Hypnotist trips. Hypnotist stands up the same turn as their main move."
   },
   {
     racers: ["Baba Yaga", "Party Animal"],
