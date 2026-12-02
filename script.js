@@ -1164,12 +1164,17 @@ function getVisibleAthletes() {
         .toLowerCase()
         .includes(searchTerm);
 
+    const abilityMatch =
+      (athlete.ability || "")
+        .toLowerCase()
+        .includes(searchTerm);
+
     const tagMatch =
       (athlete.tags || []).some(tag =>
         tag.toLowerCase().includes(searchTerm)
       );
 
-    return nameMatch || tagMatch;
+    return nameMatch || abilityMatch || tagMatch;
   });
 }
 
