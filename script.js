@@ -1159,22 +1159,17 @@ function getVisibleAthletes() {
   }
 
   return filtered.filter((athlete) => {
-    const nameMatch =
-      athlete.name
-        .toLowerCase()
-        .includes(searchTerm);
+    const searchableText = [
+      athlete.name,
+      athlete.power,
+      athlete.ability,
+      ...(Array.isArray(athlete.tags) ? athlete.tags : [])
+    ]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase();
 
-    const abilityMatch =
-      (athlete.ability || "")
-        .toLowerCase()
-        .includes(searchTerm);
-
-    const tagMatch =
-      (athlete.tags || []).some(tag =>
-        tag.toLowerCase().includes(searchTerm)
-      );
-
-    return nameMatch || abilityMatch || tagMatch;
+    return searchableText.includes(searchTerm);
   });
 }
 
