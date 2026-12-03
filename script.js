@@ -1417,10 +1417,16 @@ function findAthleteByName(name) {
 ========================= */
 
 function getInteractionsForAthlete(name) {
-  return interactionData.filter(
+  const interactions = interactionData.filter(
     interaction =>
       interaction.racers.includes(name)
   );
+
+  // Show this racer's general rulings before matchup-specific interactions.
+  return [
+    ...interactions.filter(interaction => interaction.category === "General"),
+    ...interactions.filter(interaction => interaction.category !== "General")
+  ];
 }
 
 function createInteractionHtml(
