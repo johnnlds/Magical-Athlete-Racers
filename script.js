@@ -1049,7 +1049,7 @@ const interactionData = [
   {
     racers: ["Show-Off", "Dicemonger"],
     text: "Show-Off can extend their rolling by using Dicemonger's ability, previous rolls do not get cancelled."
-  }
+  },
   {
     racers: ["Baba Yaga", "M.O.U.T.H."],
     text: "M.O.U.T.H. trips when landing on Baba Yaga, and Baba Yaga is eaten."
