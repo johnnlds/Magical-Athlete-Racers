@@ -937,10 +937,7 @@ const interactionData = [
     racers: ["Magician", "Scoocher"],
     text: "Every Magician reroll triggers Scoocher, so Scoocher moves 1 for each reroll, even if the reroll is not ultimately used."
   },
-  {
-    racers: ["Party Animal", "Baba Yaga"],
-    text: "If Party Animal moves racers simultaneously onto Baba Yaga’s space, Baba Yaga does not trip them because they arrived simultaneously."
-  },
+
   {
     racers: ["Party Animal", "M.O.U.T.H."],
     text: "When Party Animal moves M.O.U.T.H. simultaneously onto another racer, M.O.U.T.H. does not eliminate that racer from the simultaneous arrival."
@@ -983,11 +980,7 @@ const interactionData = [
   },
   {
     racers: ["Kraken", "Huge Baby"],
-    text: "Kraken tries to warp everyone onto its space, but Huge Baby prevents racers from sharing its space. Anyone who would land there gets placed behind Huge Baby instead."
-  },
-  {
-    racers: ["Kraken", "Huge Baby"],
-    text: "If Kraken uses his ability with Huge Baby in the game, Huge Baby claims that space and everyone else is moved back 1."
+    text: "If Kraken uses his ability with Huge Baby in the game, Huge Baby claims that space and everyone else is moved back 1. Huge Baby still trips."
   },
   {
     racers: ["Kraken", "Baba Yaga"],
