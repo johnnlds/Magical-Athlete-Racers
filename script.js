@@ -1097,6 +1097,11 @@ const interactionData = [
     racers: ["Mr. Dice Guy", "Skipper"],
     text: "If any of Mr. Dice Guy's rolls are a 1, Skipper goes next."
   },
+  {
+    racers: ["Switcharoo"],
+    category: "General",
+    text: "We fully switch racers, the card and character token."
+  },
 ];
 
 /* =========================
