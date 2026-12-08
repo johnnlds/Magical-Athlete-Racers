@@ -1452,14 +1452,23 @@ function getInteractionsForAthlete(name) {
 }
 
 function createInteractionHtml(
-  interaction
+  interaction,
+  currentAthleteName
 ) {
   const categoryLabel = interaction.category
     ? `<span class="interaction-category">${escapeHtml(interaction.category)}</span>`
     : "";
 
+  // In a profile, always show the selected racer first in matchup labels.
+  const orderedRacers = interaction.racers.includes(currentAthleteName)
+    ? [
+        currentAthleteName,
+        ...interaction.racers.filter(racer => racer !== currentAthleteName)
+      ]
+    : interaction.racers;
+
   const racerButtons =
-    interaction.racers
+    orderedRacers
       .map((racer, index) => {
         const separator =
           index > 0
@@ -1547,7 +1556,8 @@ function renderInteractions(athlete) {
 
       wrapper.innerHTML =
         createInteractionHtml(
-          interaction
+          interaction,
+          athlete.name
         );
 
       const card =
