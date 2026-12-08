@@ -454,7 +454,11 @@ main {
 }
 
 .ability-text {
+  max-height: 220px;
+  min-height: 0;
+  overflow-y: auto;
   margin-top: 6px;
+  padding-right: 5px;
   color: #333333;
   font-size: 1.3rem;
   font-weight: 700;
