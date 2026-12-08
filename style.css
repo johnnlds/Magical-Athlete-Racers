@@ -323,7 +323,7 @@ main {
   border-radius: 14px;
   background: #ffffff;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-  overflow: hidden;
+  overflow: visible;
   touch-action: pan-y;
 }
 
