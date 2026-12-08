@@ -164,7 +164,7 @@ const athletes = [
   {
     name: "Rocket Scientist",
     power: "Kablooey",
-    ability: "When I roll for my main move, I can move double that number. If I do, I trip after moving.",
+    ability: "I can double my main move roll. When I do, I trip.",
     image: "images/IMG_3331.png"
   },
   {
@@ -1011,6 +1011,30 @@ const interactionData = [
   {
     racers: ["Null", "Bite Mark"],
     text: "When W.E.R.E.M.O.U.T.H. passes Null they immediatley lose their ability and do not eliminate Null."
+  },
+  {
+    racers: ["Null", "Rocket Scientist"],
+    text: "If Rocket Scientist doubles his move and passes Null, he still gets his entire move and trips."
+  },
+  {
+    racers: ["Null", "Blunderdog"],
+    text: "Blunderdog does not move backward if he is ahead of Null."
+  },
+  {
+    racers: ["Null", "Diva"],
+    text: "Diva does not swap with the last place racer if ahead of Null."
+  },
+  {
+    racers: ["Null", "Doppelgängster"],
+    text: "If Doppelgängster is ahead of Null when the 1st racer finishes, that racer is not eliminated."
+  },
+  {
+    racers: ["Null", "Stepdad"],
+    text: "If the racer to Stepdad's left finishes first while Stepdad is ahead of Null, he does not get 3 points."
+  },
+  {
+    racers: ["Null", "Streaker"],
+    text: "Streaker does not get a point while passing Null."
   },
   {
     racers: ["Mr. Dice Guy"],
