@@ -1017,12 +1017,9 @@ const interactionData = [
     text: "If Rocket Scientist doubles his move and passes Null, he still gets his entire move and trips."
   },
   {
-    racers: ["Null", "Blunderdog"],
-    text: "Blunderdog does not move backward if he is ahead of Null."
-  },
-  {
-    racers: ["Null", "Diva"],
-    text: "Diva does not swap with the last place racer if ahead of Null."
+    racers: ["Null"],
+    category: "General",
+    text: "A racer passing Null immediately loses their power. A racer getting passed by Null immediately regains their power."
   },
   {
     racers: ["Null", "Doppelgängster"],
@@ -1031,10 +1028,6 @@ const interactionData = [
   {
     racers: ["Null", "Stepdad"],
     text: "If the racer to Stepdad's left finishes first while Stepdad is ahead of Null, he does not get 3 points."
-  },
-  {
-    racers: ["Null", "Streaker"],
-    text: "Streaker does not get a point while passing Null."
   },
   {
     racers: ["Mr. Dice Guy"],
@@ -1079,10 +1072,6 @@ const interactionData = [
   {
     racers: ["Banana", "Bite Mark"],
     text: "W.E.R.E.M.O.U.T.H. is tripped when passing Banana, but Banana is eliminated."
-  },
-  {
-    racers: ["Centaur", "Null"],
-    text: "When Centaur passes Null, Centaur's ability is removed and Null does not move back."
   },
   {
     racers: ["Copycat", "Bite Mark"],
@@ -1521,7 +1510,7 @@ function renderInteractions(athlete) {
   ) {
     interactionCount.textContent = "";
 
-    if (athlete.expansion || athlete.extraMile) {
+    if (athlete.extraMile && !athlete.expansion) {
       noInteractions.textContent =
         "Coming soon.";
     }
