@@ -1061,17 +1061,9 @@ const interactionData = [
     text: "Show-Off can extend their rolling by using Dicemonger's ability, previous rolls do not get cancelled."
   },
   {
-    racers: ["Baba Yaga", "M.O.U.T.H."],
-    text: "M.O.U.T.H. trips when landing on Baba Yaga, and Baba Yaga is eaten."
-  },
-  {
     racers: ["Baba Yaga"],
     category: "General",
     text: "Players landing on a space with Baba Yaga simultaneously do not trip."
-  },
-  {
-    racers: ["Banana", "Bite Mark"],
-    text: "W.E.R.E.M.O.U.T.H. is tripped when passing Banana, but Banana is eliminated."
   },
   {
     racers: ["Copycat", "Bite Mark"],
