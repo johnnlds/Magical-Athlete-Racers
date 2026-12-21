@@ -1044,6 +1044,10 @@ const interactionData = [
     text: "If Nemesis rolls any number Mr. Dice Guy does, she moves that amount."
   },
   {
+    racers: ["Nemesis", "Show-Off"],
+    text: "For each of Show-Off’s rolls, Nemesis rolls and moves if she rolls the same number."
+  },
+  {
     racers: ["Show-Off", "Le Saboteur"],
     text: "If Show-off rolls a 3 at any point, he has to go backwards the entire amount."
   },
